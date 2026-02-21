@@ -485,19 +485,6 @@ amqp://admin:admin@rabbitmq:5672
 
 ---
 
-# 🚀 Example `.env` for NestJS Inside Docker
-
-```env
-MYSQL_URL=mysql://root:root@mysql:3306/testdb
-POSTGRES_URL=postgresql://postgres:postgres123@postgres:5432/testdb
-MONGO_URL=mongodb://mongo:27017
-REDIS_URL=redis://redis:6379
-KAFKA_BROKER=kafka:9092
-RABBITMQ_URL=amqp://admin:admin@rabbitmq:5672
-```
-
----
-
 # 🔥 FULL BACKUP SCRIPT (5GB SAFE)
 
 Create `backup.sh`
